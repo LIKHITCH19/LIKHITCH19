@@ -173,7 +173,26 @@ def admissions(t, m=False):
                  chart, "Graduate admissions regression: R-squared 78.1%, standardized beta CGPA 0.67 vs GRE 0.25", m)
 
 
+def ti_capex(t, m=False):
+    chart = pair_bars(t, [("Dec '24", 3.20, False), ("Sep '26", 1.18, True)],
+                      lambda v: f"{v:.2f}x", 3.20)
+    return frame(t, "SQL · PYTHON · EXCEL · LLM", "TI 300mm fab payback",
+                 "2031", "base-case payback year",
+                 ["$19.7B capex 2021-2025; capex to", "depreciation fell 3.20x to 1.18x."],
+                 chart, "TI capex payback: base case pays back in 2031; trailing capex to depreciation fell from 3.20x to 1.18x", m)
+
+
+def dfw(t, m=False):
+    chart = h_bars(t, [("Late aircraft", 49.7, True), ("Carrier", 29.9, False),
+                       ("Airspace (NAS)", 12.7, False)], lambda v: f"{v:.1f}%", 49.7)
+    return frame(t, "POSTGRESQL · SQL · TABLEAU", "DFW flight delay root cause",
+                 "10th of 10", "DFW on-time rank, American hubs",
+                 ["4.4M DOT flight records; swaps", "cause 35% of late-aircraft delay."],
+                 chart, "DFW flight delays: last of American's 10 hubs on time; late aircraft 49.7% of delay minutes", m)
+
+
 STATIC = {
+    "ti-capex": ti_capex, "dfw": dfw,
     "chipotle": chipotle, "tariffs": tariffs, "supply-chain": supply_chain,
     "swiggy": swiggy, "admissions": admissions,
 }
