@@ -1,54 +1,59 @@
+<a href="https://likhit-chiliveri.pages.dev"><picture>
+  <source media="(max-width: 767px)" srcset="assets/hero-m.svg">
+  <img alt="I'm Likhit. Finding why the numbers moved. Business analyst: finance, operations, supply chain data. A floppy disk labelled Likhit Vardhan Chiliveri sits above a disk drive that reads likhit-chiliveri.pages.dev." src="assets/hero.svg" width="100%">
+</picture></a>
+
+<img alt="Results: NOV budget misses explained 85%+, UNT dispatch time -18%, ACKO renewals +12%, Caterpillar manual entry -50%, Chipotle forecast error 7 bps, DFW late aircraft 49.7% of delay, TI capex to depreciation 3.20x to 1.18x, furniture duty 5.3% to 17.5%." src="assets/ticker.svg" width="100%">
+
+**Business Analyst with cross-industry experience in manufacturing finance, digital insurance, transportation operations and supply chain logistics.** I trace a missed number back to the transaction behind it, explain it in one sentence, and fix the report or process so it doesn't happen again.
+
+**[Portfolio](https://likhit-chiliveri.pages.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/likhitvardhanchiliveri/)** &nbsp;·&nbsp; **[Tableau Public](https://public.tableau.com/app/profile/likhit.vardhan.chiliveri)**
+
+<br>
+
+<img alt="Selected work. Seven disks, seven public repositories. The starred four are the place to start." src="assets/title-work.svg" width="100%">
+
+<p>
+<a href="https://github.com/LIKHITCH19/chipotle-fpa-forecast"><img alt="Disk 1 of 7, start here. Chipotle: a 2027 margin budget and a Q3 forecast made before earnings. 7 bps Q3 2026 margin forecast error." src="assets/disk-chipotle.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/dfw-flight-delays-sql"><img alt="Disk 2 of 7, start here. DFW flight delays: where American's hub loses time. $506M rough 2025 cost of delay, 4.4M records in SQL." src="assets/disk-dfw.svg" width="440"></a>
+</p>
+<p>
+<a href="https://github.com/LIKHITCH19/furniture-tariff-exposure"><img alt="Disk 3 of 7, start here. US furniture imports: tariff exposure and the sourcing shift. $3.8B added duty a year as the rate tripled." src="assets/disk-tariffs.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/ti-capex-payback"><img alt="Disk 4 of 7, start here. Texas Instruments: did the 300mm fab bet pay back? 2031 base-case payback year." src="assets/disk-ti.svg" width="440"></a>
+</p>
+<p>
+<a href="https://github.com/LIKHITCH19/supply-chain-delivery-analytics"><img alt="Disk 5 of 7. Global health supply chain: why some shipments arrive late. 24.9% late-delivery rate into Congo, DRC." src="assets/disk-supply-chain.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/swiggy-sales-analytics-dashboard"><img alt="Disk 6 of 7. Swiggy sales: the Excel dashboard that was quietly wrong. 13% sales understated before the fix." src="assets/disk-swiggy.svg" width="440"></a>
+</p>
+<p>
+<a href="https://github.com/LIKHITCH19/graduate-admissions-analysis"><img alt="Disk 7 of 7. Graduate admissions: a coursework analysis, replicated and corrected. 78.1% R-squared on GRE and CGPA." src="assets/disk-admissions.svg" width="440"></a>
+<a href=".github/workflows/live-tile.yml"><img alt="Live: restaurant menu inflation, CPI food away from home year over year, redrawn from the BLS API every Monday." src="assets/live.svg" width="440"></a>
+</p>
+
+Each disk opens its repository. The full case studies, with live charts and a SQL console you can run, are on the **[portfolio site](https://likhit-chiliveri.pages.dev)**. The last card redraws itself every Monday from the BLS API ([script](scripts/update_live_tile.py)); I picked restaurant prices because pricing was the biggest lever in my Chipotle model.
+
+<br>
+
+<img alt="Experience" src="assets/title-exp.svg" width="100%">
+
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/header-m-dark.svg">
-  <source media="(max-width: 767px)" srcset="assets/header-m-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Likhit Vardhan Chiliveri, Business Analyst. Chart of Chipotle's restaurant margin, reported for 2024-2025 and my forecast for 2026-2027." src="assets/header-light.svg" width="100%">
+  <source media="(max-width: 767px)" srcset="assets/exp-m.svg">
+  <img alt="Timeline 2021 to 2026: NOV Inc. FP&A 2026, UNT Transportation 2025 to 2026, ACKO 2024, Caterpillar 2023, MS Business Analytics at UNT 2025 to 2026, BBA at Osmania University 2021 to 2024." src="assets/exp.svg" width="100%">
 </picture>
 
-I'm a business analyst, and the part of the job I care about most is getting the numbers right. My projects start with a real business question, pull public data from the source (SEC filings, the Census API, BLS), and end with a model or dashboard plus a plain write-up of what I'd actually do about it.
+- **Business Analyst Intern, FP&A** · NOV Inc. · Jul 2026 to now. Traced budget misses past the GL to the production orders behind them.
+- **Graduate Data Analyst, Transportation Operations** · University of North Texas · Jan 2025 to Jun 2026. Redesigned dispatch triage; response time down 18%.
+- **Business Analyst, Data & Analytics** · ACKO General Insurance · Jul to Dec 2024. Renewal analysis behind a 12% lift in renewal rate.
+- **Business Analyst Intern, Logistics & Supply Chain** · Caterpillar Inc. · Mar 2023 to Jan 2024. Rebuilt freight intake; manual data entry down 50%.
 
-Each card below is one project. The big number is the main result, and every figure on it comes from that repo.
+MS, Business Analytics, University of North Texas &nbsp;·&nbsp; BBA, Osmania University
+<br>Microsoft Certified: Power BI Data Analyst Associate (PL-300) &nbsp;·&nbsp; Microsoft Office Specialist: Excel Associate
 
-### Selected work
+<br>
 
-<p>
-<a href="https://github.com/LIKHITCH19/ti-capex-payback"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/ti-capex-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/ti-capex-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/ti-capex-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/ti-capex-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ti-capex-dark.svg"><img alt="TI capex payback: base case pays back in 2031; capex to depreciation fell from 3.20x to 1.18x" src="assets/ti-capex-light.svg"></picture></a>
-<a href="https://github.com/LIKHITCH19/dfw-flight-delays-sql"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/dfw-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/dfw-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/dfw-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/dfw-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/dfw-dark.svg"><img alt="DFW flight delays: last of American's 10 hubs on time; late aircraft 49.7% of delay minutes" src="assets/dfw-light.svg"></picture></a>
-</p>
-<p>
-<a href="https://github.com/LIKHITCH19/chipotle-fpa-forecast"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/chipotle-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/chipotle-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/chipotle-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/chipotle-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/chipotle-dark.svg"><img alt="Chipotle FP&A forecast: Q3 2026 margin forecast 23.4% vs actual 23.3%" src="assets/chipotle-light.svg"></picture></a>
-<a href="https://github.com/LIKHITCH19/furniture-tariff-exposure"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/tariffs-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/tariffs-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/tariffs-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/tariffs-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tariffs-dark.svg"><img alt="Furniture tariff exposure: effective duty rate 5.3% in 2024 to 17.5% in Aug 2026" src="assets/tariffs-light.svg"></picture></a>
-</p>
-<p>
-<a href="https://github.com/LIKHITCH19/supply-chain-delivery-analytics"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/supply-chain-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/supply-chain-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/supply-chain-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/supply-chain-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/supply-chain-dark.svg"><img alt="Supply chain delivery: 24.9% late-delivery rate in Congo DRC" src="assets/supply-chain-light.svg"></picture></a>
-<a href="https://github.com/LIKHITCH19/swiggy-sales-analytics-dashboard"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/swiggy-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/swiggy-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/swiggy-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/swiggy-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/swiggy-dark.svg"><img alt="Swiggy sales dashboard: sales corrected from 46.2M to 53.0M rupees" src="assets/swiggy-light.svg"></picture></a>
-</p>
-<p>
-<a href="https://github.com/LIKHITCH19/graduate-admissions-analysis"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/admissions-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/admissions-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/admissions-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/admissions-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/admissions-dark.svg"><img alt="Graduate admissions regression: R-squared 78.1%" src="assets/admissions-light.svg"></picture></a>
-<a href=".github/workflows/live-tile.yml"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/live-m-dark.svg"><source media="(max-width: 767px)" srcset="assets/live-m-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/live-w-dark.svg"><source media="(max-width: 1279px)" srcset="assets/live-w-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img alt="Live tile: restaurant menu inflation from BLS" src="assets/live-light.svg"></picture></a>
-</p>
+<a href="https://likhit-chiliveri.pages.dev"><picture>
+  <source media="(max-width: 767px)" srcset="assets/contact-m.svg">
+  <img alt="Let's make it add up. likhit-chiliveri.pages.dev" src="assets/contact.svg" width="100%">
+</picture></a>
 
-The last card updates itself. Every Monday a GitHub Action pulls the BLS series for restaurant prices (CPI, food away from home), works out the year-over-year change and redraws the chart ([script](scripts/update_live_tile.py)). I picked it because pricing was the biggest lever in my Chipotle model.
-
-The Chipotle forecast was published on [Tableau Public](https://public.tableau.com/app/profile/likhit.vardhan.chiliveri/viz/ChipotleFPA-2027MarginBudgetandQ32026Forecast/ChipotleFPA) on Oct 16, before the company reported.
-
-### How I work
-
-<picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/flow-m-dark.svg">
-  <source media="(max-width: 767px)" srcset="assets/flow-m-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img alt="How I work: business question, public data from the source, clean and check against reported totals, SQL and Python analysis, Excel model or Tableau / Power BI dashboard, write-up of findings, limits and next steps" src="assets/flow-light.svg" width="100%">
-</picture>
-
-### Experience
-
-- **Business Analyst Intern (FP&A)**, NOV Inc. &nbsp;·&nbsp; Jul 2026 to now
-- **Data Analyst, Transportation Operations**, University of North Texas
-- **Business Analyst**, ACKO General Insurance
-- **Business Analyst Intern**, Caterpillar
-
-MS in Business Analytics, University of North Texas &nbsp;·&nbsp; BBA, Osmania University
-<br>Microsoft Certified: Power BI Data Analyst (PL-300) &nbsp;·&nbsp; Microsoft Excel certification
-
-<sub>The graphics on this page are SVGs drawn by the scripts in this repo, from my own project results.</sub>
+**[Portfolio](https://likhit-chiliveri.pages.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/likhitvardhanchiliveri/)** &nbsp;·&nbsp; **[Tableau Public](https://public.tableau.com/app/profile/likhit.vardhan.chiliveri)**
