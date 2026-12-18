@@ -74,12 +74,12 @@ def t(x, y, s, fam, size, fill, anchor="start", ls=0):
 
 
 def render(pts):
-    W, H = 440, 270
+    W, H = 440, 228
     vals = [v for _, v in pts]
     lo, hi = min(vals), max(vals)
     pad = max(0.3, (hi - lo) * 0.2)
     lo, hi = lo - pad, hi + pad
-    cx0, cx1, cy0, cy1 = 30, 186, 70, 214
+    cx0, cx1, cy0, cy1 = 28, 150, 62, 174
     X = lambda i: cx0 + i / (len(vals) - 1) * (cx1 - cx0)
     Y = lambda v: cy1 - (v - lo) / (hi - lo) * (cy1 - cy0)
     path = "M" + " L".join(f"{X(i):.1f} {Y(v):.1f}" for i, v in enumerate(vals))
@@ -96,24 +96,24 @@ def render(pts):
          '<stop offset=".55" stop-color="#121212"/><stop offset="1" stop-color="#0a0a0a"/></radialGradient></defs>',
          f'<rect width="{W}" height="{H}" rx="16" fill="url(#s)"/><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="15.5" fill="none" stroke="#262626"/>']
     # chart panel
-    b.append(f'<rect x="18" y="44" width="182" height="200" rx="8" fill="#0e0e0e" stroke="#262626"/>')
+    b.append(f'<rect x="16" y="36" width="146" height="170" rx="8" fill="#0e0e0e" stroke="#262626"/>')
     for v in (lo + (hi - lo) * f for f in (0.15, 0.5, 0.85)):
         b.append(f'<line x1="{cx0}" x2="{cx1}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="#222"/>')
         b.append(t(cx0, Y(v) - 4, f"{v:.1f}%", "LMono", 9, "#6f6f6c"))
     b.append(f'<path d="{path}" fill="none" stroke="{RED}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>')
     b.append(f'<circle cx="{X(len(vals) - 1):.1f}" cy="{Y(latest):.1f}" r="4" fill="{RED}" stroke="#0e0e0e" stroke-width="2"/>')
-    b.append(t(cx0, 232, month(pts[0][0], True), "LMono", 10, FOG))
-    b.append(t(cx1, 232, month(k, True), "LMono", 10, FOG, "end"))
-    b.append(f'<circle class="led" cx="34" cy="60" r="4" fill="#55b483"/>')
-    b.append(t(44, 64, "LIVE", "LMono", 10, "#9fd5b6", ls=1.2))
+    b.append(t(cx0, 194, month(pts[0][0], True), "LMono", 10, FOG))
+    b.append(t(cx1, 194, month(k, True), "LMono", 10, FOG, "end"))
+    b.append(f'<circle class="led" cx="30" cy="50" r="4" fill="#55b483"/>')
+    b.append(t(40, 54, "LIVE", "LMono", 10, "#9fd5b6", ls=1.2))
     # text
-    x = 214
-    b.append(t(x, 44, "LIVE · BLS · MONDAYS", "LMono", 11, FOG, ls=1.2))
-    b.append(t(x, 74, "Restaurant menu inflation", "LSansB", 17, SNOW))
-    b.append(t(x, 96, "(the lever in my Chipotle model)", "LMono", 11, "#a9a9a6"))
-    b.append(t(x - 2, 160, f"{latest:+.1f}%", "LDot", 48, RED))
-    b.append(t(x, 184, "CPI food away from home,", "LMono", 12, "#a9a9a6"))
-    b.append(t(x, 201, f"year over year, {month(k)}", "LMono", 12, "#a9a9a6"))
+    x = 178
+    b.append(t(x, 38, "LIVE · BLS · EVERY MONDAY", "LMono", 11, FOG, ls=1.2))
+    b.append(t(x, 64, "Restaurant menu inflation", "LSansB", 16, SNOW))
+    b.append(t(x, 84, "the price lever in my Chipotle model", "LMono", 11, "#a9a9a6"))
+    b.append(t(x - 2, 136, f"{latest:+.1f}%", "LDot", 44, RED))
+    b.append(t(x, 158, "CPI food away from home,", "LMono", 11, "#a9a9a6"))
+    b.append(t(x, 173, f"year over year, {month(k)}", "LMono", 11, "#a9a9a6"))
     b.append("</svg>")
     return "".join(b)
 
