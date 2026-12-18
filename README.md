@@ -14,20 +14,20 @@
 <img alt="Selected work. Seven disks, seven public repositories. The starred four are the place to start." src="assets/title-work.svg" width="100%">
 
 <p>
-<a href="https://github.com/LIKHITCH19/chipotle-fpa-forecast"><img alt="Disk 1 of 7, start here. Chipotle: a 2027 margin budget and a Q3 forecast made before earnings. 7 bps Q3 2026 margin forecast error." src="assets/disk-chipotle.svg" width="440"></a>
-<a href="https://github.com/LIKHITCH19/dfw-flight-delays-sql"><img alt="Disk 2 of 7, start here. DFW flight delays: where American's hub loses time. $506M rough 2025 cost of delay, 4.4M records in SQL." src="assets/disk-dfw.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/chipotle-fpa-forecast"><img alt="Disk 1 of 7, start here. Chipotle: a 2027 margin budget and a Q3 forecast made before earnings. 7 bps Q3 2026 margin forecast error." src="assets/disk-chipotle.svg" width="49%"></a>
+<a href="https://github.com/LIKHITCH19/dfw-flight-delays-sql"><img alt="Disk 2 of 7, start here. DFW flight delays: where American's hub loses time. $506M rough 2025 cost of delay, 4.4M records in SQL." src="assets/disk-dfw.svg" width="49%"></a>
 </p>
 <p>
-<a href="https://github.com/LIKHITCH19/furniture-tariff-exposure"><img alt="Disk 3 of 7, start here. US furniture imports: tariff exposure and the sourcing shift. $3.8B added duty a year as the rate tripled." src="assets/disk-tariffs.svg" width="440"></a>
-<a href="https://github.com/LIKHITCH19/ti-capex-payback"><img alt="Disk 4 of 7, start here. Texas Instruments: did the 300mm fab bet pay back? 2031 base-case payback year." src="assets/disk-ti.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/furniture-tariff-exposure"><img alt="Disk 3 of 7, start here. US furniture imports: tariff exposure and the sourcing shift. $3.8B added duty a year as the rate tripled." src="assets/disk-tariffs.svg" width="49%"></a>
+<a href="https://github.com/LIKHITCH19/ti-capex-payback"><img alt="Disk 4 of 7, start here. Texas Instruments: did the 300mm fab bet pay back? 2031 base-case payback year." src="assets/disk-ti.svg" width="49%"></a>
 </p>
 <p>
-<a href="https://github.com/LIKHITCH19/supply-chain-delivery-analytics"><img alt="Disk 5 of 7. Global health supply chain: why some shipments arrive late. 24.9% late-delivery rate into Congo, DRC." src="assets/disk-supply-chain.svg" width="440"></a>
-<a href="https://github.com/LIKHITCH19/swiggy-sales-analytics-dashboard"><img alt="Disk 6 of 7. Swiggy sales: the Excel dashboard that was quietly wrong. 13% sales understated before the fix." src="assets/disk-swiggy.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/supply-chain-delivery-analytics"><img alt="Disk 5 of 7. Global health supply chain: why some shipments arrive late. 24.9% late-delivery rate into Congo, DRC." src="assets/disk-supply-chain.svg" width="49%"></a>
+<a href="https://github.com/LIKHITCH19/swiggy-sales-analytics-dashboard"><img alt="Disk 6 of 7. Swiggy sales: the Excel dashboard that was quietly wrong. 13% sales understated before the fix." src="assets/disk-swiggy.svg" width="49%"></a>
 </p>
 <p>
-<a href="https://github.com/LIKHITCH19/graduate-admissions-analysis"><img alt="Disk 7 of 7. Graduate admissions: a coursework analysis, replicated and corrected. 78.1% R-squared on GRE and CGPA." src="assets/disk-admissions.svg" width="440"></a>
-<a href=".github/workflows/live-tile.yml"><img alt="Live: restaurant menu inflation, CPI food away from home year over year, redrawn from the BLS API every Monday." src="assets/live.svg" width="440"></a>
+<a href="https://github.com/LIKHITCH19/graduate-admissions-analysis"><img alt="Disk 7 of 7. Graduate admissions: a coursework analysis, replicated and corrected. 78.1% R-squared on GRE and CGPA." src="assets/disk-admissions.svg" width="49%"></a>
+<a href=".github/workflows/live-tile.yml"><img alt="Live: restaurant menu inflation, CPI food away from home year over year, redrawn from the BLS API every Monday." src="assets/live.svg" width="49%"></a>
 </p>
 
 Each disk opens its repository. The full case studies, with live charts and a SQL console you can run, are on the **[portfolio site](https://likhit-chiliveri.pages.dev)**. The last card redraws itself every Monday from the BLS API ([script](scripts/update_live_tile.py)); I picked restaurant prices because pricing was the biggest lever in my Chipotle model.
